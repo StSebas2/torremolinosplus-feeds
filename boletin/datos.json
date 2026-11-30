@@ -208,10 +208,10 @@
     ],
     "recuentos": {
         "socios_activos": 33,
-        "eventos_en_agenda": 82,
-        "ofertas_vigentes": 14,
+        "eventos_en_agenda": 84,
+        "ofertas_vigentes": 15,
         "ofertas_por_tipo": {
-            "comida": 9,
+            "comida": 10,
             "ocio": 5
         }
     }
