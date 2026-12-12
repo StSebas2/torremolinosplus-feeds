@@ -55,7 +55,7 @@
                 {
                     "titulo": "BLACK Main Party de Infinity Festival",
                     "inicio": "2027-06-19 00:30",
-                    "url": "https://torremolinosplus.com/eventos/black-main-party-de-infinity-festival/"
+                    "url": "https://torremolinosplus.com/eventos/black-main-party-de-infinity-festival-19-junio-2027/"
                 },
                 {
                     "titulo": "Infinity X Awards 2027",
@@ -177,7 +177,7 @@
             "inicio": "2027-06-19 00:30",
             "fin": null,
             "lugar": "Centuryon Torremolinos",
-            "url": "https://torremolinosplus.com/eventos/black-main-party-de-infinity-festival/"
+            "url": "https://torremolinosplus.com/eventos/black-main-party-de-infinity-festival-19-junio-2027/"
         },
         {
             "titulo": "MadBear Beach Torremolinos 2027",
@@ -203,7 +203,7 @@
     ],
     "recuentos": {
         "socios_activos": 33,
-        "eventos_en_agenda": 96,
+        "eventos_en_agenda": 97,
         "ofertas_vigentes": 14,
         "ofertas_por_tipo": {
             "comida": 9,
