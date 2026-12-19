@@ -184,12 +184,11 @@
     "recuentos": {
         "socios_activos": 33,
         "eventos_en_agenda": 105,
-        "ofertas_vigentes": 23,
+        "ofertas_vigentes": 16,
         "ofertas_por_tipo": {
-            "alojamiento": 5,
+            "alojamiento": 1,
             "comida": 10,
-            "ocio": 5,
-            "otro": 3
+            "ocio": 5
         }
     }
 }
