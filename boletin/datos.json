@@ -118,13 +118,6 @@
             "url": "https://torremolinosplus.com/eventos/navidaddy/"
         },
         {
-            "titulo": "Daddy Xmas Torremolinos 2026",
-            "inicio": "2026-12-27 18:00",
-            "fin": "2026-12-30 23:59",
-            "lugar": "Baloo Bar, AQUA Emporio, Hotel Ritual y El 12 Bar",
-            "url": "https://torremolinosplus.com/eventos/daddy-xmas-torremolinos-2026/"
-        },
-        {
             "titulo": "12.º ILBS+ Torremolinos Meeting 2027",
             "inicio": "2027-01-14 19:00",
             "fin": "2027-01-17 23:59",
@@ -190,11 +183,11 @@
     ],
     "recuentos": {
         "socios_activos": 33,
-        "eventos_en_agenda": 103,
-        "ofertas_vigentes": 18,
+        "eventos_en_agenda": 101,
+        "ofertas_vigentes": 17,
         "ofertas_por_tipo": {
             "alojamiento": 5,
-            "comida": 8,
+            "comida": 7,
             "ocio": 5
         }
     }
